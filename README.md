@@ -133,4 +133,4 @@ https://doi.org/10.3390/s23239469
 * Firdani Rianda Putra - reduction to 5-box and extension to 12 phases
 * Zow Ormazabal - stabilization and GUI improvement
 
-See BraintimeLab (http://braintime.tmu.edu.tw) for the official release version.
+See BraintimeLab (https://braintime.science/) for the official release version.
